@@ -1,7 +1,7 @@
 # Threat Intel Aggregator — Payment Fraud Edition
 
 ### IOC Lookup View
-![IOC Lookup](./ioc-lookup-preview.png)
+![IOC Lookup](./IOC-Lookup-preview.png)
 
 ### Payment Fraud Watchlist View
 ![Watchlist](./payment-fraud-watchlist-preview.png)
