@@ -1,5 +1,14 @@
 # Threat Intel Aggregator — Payment Fraud Edition
 
+### IOC Lookup View
+![IOC Lookup](./IOC-Lookup-preview.png)
+
+### Payment Fraud Watchlist View
+![Watchlist](./payment-fraud-watchlist-preview.png)
+
+### Feed Status View
+![Feed Status](./feed-status-preview.png)
+
 A full-stack threat intelligence feed aggregator tailored for financial institutions and payment platforms. Queries AbuseIPDB, VirusTotal, and AlienVault OTX concurrently, then enriches results with a **payment fraud scoring layer** that identifies risk to specific payment rails, fraud typologies, and compliance frameworks.
 
 ---
